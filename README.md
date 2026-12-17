@@ -18,3 +18,4 @@ Students at the university often struggle to report IT problems such as Wi-Fi is
 - Faster response to student problems.
 - No lost requests, everything is tracked in one place.
 - Easy access from any device, anywhere on campus.
+- Helps IT staff organize and prioritize their work.
